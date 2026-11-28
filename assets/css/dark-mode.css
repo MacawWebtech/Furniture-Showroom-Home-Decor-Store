@@ -1,0 +1,90 @@
+/* ==========================================================================
+   Hearthwood — dark-mode.css
+   Activated by <html data-theme="dark"> (set by main.js / inline head script).
+   Most components read CSS variables, so the theme is mainly a token swap.
+   ========================================================================== */
+[data-theme="dark"] {
+  --primary: #C6A77D;
+  --primary-hover: #D8BD95;
+  --secondary: #C6A77D;
+  --accent: #D2B48A;
+  --bg: #191714;
+  --bg-alt: #221F1B;
+  --surface: #2A2621;
+  --heading: #F3EEE7;
+  --text: #C9C1B5;
+  --muted: #A39B8F;
+  --border: #3A352E;
+  --dark: #0F0E0C;
+  --on-primary: #191714;
+  --link: #D8BD95;
+  --success: #7FC495;
+  --danger: #F08A78;
+  --badge-new: #4F8A75;
+  --badge-best: #A67C52;
+  --overlay: rgba(0, 0, 0, .7);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, .3);
+  --shadow: 0 12px 32px rgba(0, 0, 0, .35);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, .5);
+  color-scheme: dark;
+}
+
+[data-theme="dark"] .site-header { background: color-mix(in srgb, #1E1B18 94%, transparent); }
+[data-theme="dark"] .site-header--luxe { background: #1E1B18; }
+[data-theme="dark"] img { filter: brightness(.9) contrast(1.02); }
+[data-theme="dark"] .brand img, [data-theme="dark"] .lightbox img { filter: none; }
+[data-theme="dark"] .btn-outline:hover { --btn-fg: #191714; }
+[data-theme="dark"] .btn-c:hover { box-shadow: 0 10px 24px rgba(0, 0, 0, .35); }
+[data-theme="dark"] .pill[aria-pressed="true"], [data-theme="dark"] .pill.is-active,
+[data-theme="dark"] .view-toggle button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #191714; }
+[data-theme="dark"] .badge-c:not(.badge-new):not(.badge-best):not(.badge-sale) { background: #F3EEE7; color: #191714; }
+[data-theme="dark"] .input-c { background-color: #221F1B; }
+[data-theme="dark"] .input-c:focus { background-color: #26221E; }
+[data-theme="dark"] select.input-c { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23C9C1B5' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
+[data-theme="dark"] .section-dark, [data-theme="dark"] .site-footer, [data-theme="dark"] .cta-band, [data-theme="dark"] .pricing-card.is-featured { background: #0F0E0C; }
+[data-theme="dark"] .pricing-card.is-featured { border-color: var(--primary); }
+[data-theme="dark"] .toast-c { background: #F3EEE7; color: #191714; }
+[data-theme="dark"] .avatar { background: #A67C52; color: #FFFFFF; }
+[data-theme="dark"] .map-placeholder { background:
+  linear-gradient(0deg, transparent 49.5%, #332E28 49.5%, #332E28 50.5%, transparent 50.5%) 0 0/80px 80px,
+  linear-gradient(90deg, transparent 49.5%, #332E28 49.5%, #332E28 50.5%, transparent 50.5%) 0 0/80px 80px, #221F1B; }
+[data-theme="dark"] .search-overlay { background: color-mix(in srgb, #191714 97%, transparent); }
+[data-theme="dark"] .skip-link { background: #F3EEE7; color: #191714; }
+[data-theme="dark"] ::selection { color: #191714; }
+[data-theme="dark"] .error-art .ea-wall { fill: #2A2621; }
+[data-theme="dark"] .error-art .ea-floor { fill: #3A352E; }
+
+/* Top announcement bar — warm espresso tone, distinct from header & footer */
+[data-theme="dark"] .hx-top, [data-theme="dark"] .topbar {
+  background: linear-gradient(90deg, #3A2C1F, #2E2318 55%, #3A2C1F);
+  color: #E6D9C6; border-bottom: 1px solid rgba(198, 167, 125, .22);
+}
+[data-theme="dark"] .hx-top a, [data-theme="dark"] .topbar a { color: #F3E4CB; }
+[data-theme="dark"] .hx-top .icon { color: #D8BD95; }
+[data-theme="dark"] .hx-top-cta { color: #D8BD95 !important; }
+[data-theme="dark"] body, [data-theme="dark"] html { background: var(--bg); }
+[data-theme="dark"] .map-embed { filter: invert(.92) hue-rotate(180deg) brightness(.95) contrast(.9); }
+
+/* Home 2 split banner — dark variant (hard-coded cream colours in light mode) */
+[data-theme="dark"] .hero-split { background: #1B1814; }
+[data-theme="dark"] .hero-split-text { background: linear-gradient(135deg, #24201B 0%, #1B1814 100%); }
+[data-theme="dark"] .hero-split-text::after { color: rgba(198, 167, 125, .06); }
+[data-theme="dark"] .hero-split-text .eyebrow, [data-theme="dark"] .hero-split-text h1 em { color: #C6A77D; }
+[data-theme="dark"] .hero-split-text h1 { color: #F3EEE7; }
+[data-theme="dark"] .hero-split-text .lead { color: #C9C1B5; }
+[data-theme="dark"] .hero-split-text::before { color: rgba(198, 167, 125, .08); }
+[data-theme="dark"] .hero-mini-list span { color: #D9D2C7; background: rgba(255, 255, 255, .05); border-color: rgba(198, 167, 125, .3); }
+[data-theme="dark"] .hero-mini-list .icon { color: #C6A77D; }
+[data-theme="dark"] .hero-split .hero-actions .btn-outline { --btn-fg: #F3EEE7; --btn-bd: rgba(243, 238, 231, .5); }
+[data-theme="dark"] .hero-split .hero-actions .btn-outline:hover { --btn-bg: #F3EEE7; --btn-fg: #191714; --btn-bd: #F3EEE7; }
+
+
+
+/* Home 2 decorative footer label: retain readable contrast in dark mode. */
+[data-theme="dark"] .hero-split-text::after {
+  color: #C6A77D !important;
+  opacity: 1 !important;
+}
+[data-theme="dark"] .hero-split-text::before {
+  content: none !important;
+}
