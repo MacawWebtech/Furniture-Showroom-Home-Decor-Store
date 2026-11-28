@@ -1,0 +1,8 @@
+# Replace example.com with your domain before going live
+User-agent: *
+Allow: /
+Disallow: /documentation/
+Disallow: /404.html
+Disallow: /coming-soon.html
+
+Sitemap: https://www.example.com/sitemap.xml
